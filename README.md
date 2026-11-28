@@ -1,9 +1,9 @@
 <h1 align="center">¡Hola! Soy Marce 🚀</h1>
-<h3 align="center">Estudiante de 1º DAM | Apasionado por el Desarrollo Multiplataforma y el Análisis de Datos</h3>
+<h3 align="center">Estudiante de 2º DAM | Apasionado por el Desarrollo Multiplataforma y el Análisis de Datos</h3>
 
 <p align="center">
   <a href="mailto:marcelinoalmansagarcia@gmail.com">
-    <img src="https://img.shields.io/badge/maralgar8@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/marcelinoalmansagarcia@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
 
 ### 👨‍💻 Sobre mí
 
-Actualmente, soy estudiante de primer año del Ciclo Formativo de Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)** en Atlántida Formación Profesional. Me apasiona resolver problemas lógicos y transformar ideas en soluciones tecnológicas funcionales.
+Actualmente, soy estudiante de segundo año del Ciclo Formativo de Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)** en Atlántida Formación Profesional. Me apasiona resolver problemas lógicos y transformar ideas en soluciones tecnológicas funcionales.
 
 * 🎓 Formándome sólidamente en la lógica de programación y el ciclo de vida del desarrollo de software.
 * 🚀 Mi objetivo es seguir creciendo técnicamente y encontrar una primera oportunidad (prácticas o junior) donde pueda aportar valor mientras aprendo.
@@ -22,29 +22,6 @@ Actualmente, soy estudiante de primer año del Ciclo Formativo de Grado Superior
 
 * 💻 **Estudios Oficiales:** Fortaleciendo la base de programación orientada a objetos, bases de datos y desarrollo de interfaces.
 * 📊 **Autoaprendizaje (Interés especial):** Explorando el mundo de la Ciencia de Datos. Estoy aprendiendo **Análisis de Datos con Python**, profundizando específicamente en la biblioteca **NumPy** para la manipulación eficiente de matrices numéricas.
-
----
-
-### 🛠️ Mi Stack Tecnológico
-
-<h4 align="left">Lenguajes y Desarrollo Web (Formación Base)</h4>
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-<h4 align="left">Análisis de Datos (En aprendizaje activo)</h4>
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
-
-<h4 align="left">Herramientas</h4>
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
 
 ---
 
