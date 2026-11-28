@@ -2,7 +2,7 @@
 <h3 align="center">Estudiante de 1º DAM | Apasionado por el Desarrollo Multiplataforma y el Análisis de Datos</h3>
 
 <p align="center">
-  <a href="mailto:maralgar8@gmail.com">
+  <a href="mailto:marcelinoalmansagarcia@gmail.com">
     <img src="https://img.shields.io/badge/maralgar8@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
